@@ -75,3 +75,5 @@ finally a line of code that implements the function to detect the swinging point
      
      return closestSwing;
  }
+ At the end of our meet up David gave me a link to a video that shows someone made grappling hook in 2D Unity so he can see what I thought about it before we went ahead and implement it into the project Next time we meet again. 
+Time Taken 3 Hours 
