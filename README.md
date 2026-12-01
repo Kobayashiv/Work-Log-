@@ -38,6 +38,7 @@ private void ThrowLine()
     StretchLine(closestSwing);
     Debug.Log(closestSwing.name);
 }
+
 Next came a line of code to get the line to rotate when it detects a different swing point 
 
 private void RotateTowardsSwing(Transform swing)
