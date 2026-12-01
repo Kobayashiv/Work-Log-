@@ -13,7 +13,8 @@ private void Jump()
 {
     rb.linearVelocityY = JumpForce;
 } 
-for the move input it was 
+
+for the move input the void that was written out was 
 
 private void readinput ()
 {
