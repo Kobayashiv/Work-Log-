@@ -7,3 +7,66 @@ Time Spent 2 Hours
 
 Thursday 26th 
 At 2am I met up with David  to discuss what I wanted to work on for my final year project I discussed the swinging mechanic that I wanted to make for one of my components  I showed him an example of a 3D Game called Chaindive https://youtu.be/n7FWlmoY5IM?si=XJ8uvYYJLSXvzWLZ as reference of what I want to recreate for the project and he stated that it's really complicated to recreate something like that in unity due to the amount of code that'll have to be written for it to function properly. I then showed him another reference of a game that also used swinging physics called Umihara Kawase https://youtu.be/f7fTyhNsXB8?si=Z9OvEWse_cGdW0RM and was a much better reference since there's less code to write for it to work. After wards he helped me fix the code for the required component so that the physics can automatically work on the Game Object that's the PlayerCharacter. 
+the problem that I was facing that I had the wrong closing brackets for the code to function properly it was { instead of the [ that was the correct line of code to activate it. Afterwards we spend time adding the jump fuction and move input to work 
+
+private void Jump()
+{
+    rb.linearVelocityY = JumpForce;
+} 
+for the move input it was 
+
+private void readinput ()
+{
+    Keyboard kb = Keyboard.current;
+
+    if (kb.aKey.isPressed) moveInput = -1f; 
+    if (kb.dKey.isPressed) moveInput = 1f;
+
+    if (kb.spaceKey.wasPressedThisFrame) Jump();
+    if (kb.upArrowKey.wasPressedThisFrame) ThrowLine();
+}
+Then we begun to add a private void where it'll include 3 different pieces of code to the project so that upon starting the project when I press up on the arrow key it'll be able to attach to 3 nearby squares blocks that all have a swinging point. David turned the square blocks and the swinging point into prefabs so that we can reuse the same assets again. The swinging point is the green dot where the player will be swinging from in the game.
+David originally added a recast because I he thought that the player was going to use the blocks to swing from them so he added it in but cancelled it out with // because it wasn't what I was aiming for with the project. 
+
+private void ThrowLine()
+{
+    //RaycastHit2D hit = Physics2D.Raycast(linePoint.position, Vector2.up,10f,swingLayer);
+    //if (hit) { Debug.Log("Swinging"); }
+   closestSwing =  ClosestSwing();
+    RotateTowardsSwing(closestSwing);
+    StretchLine(closestSwing);
+    Debug.Log(closestSwing.name);
+}
+Next came a line of code to get the line to rotate when it detects a different swing point 
+
+private void RotateTowardsSwing(Transform swing)
+{
+    linePoint.eulerAngles = Vector3.zero;
+    Vector3 look = transform.InverseTransformPoint(swing.GetChild(0).position);
+    float angle = Mathf.Atan2(look.y, look.x) * Mathf.Rad2Deg - 90;
+    linePoint.Rotate(0,0,angle);
+}
+Line of code for the line to stretch when in a different position in game    
+private void StretchLine(Transform swing)
+{
+    float dis = Vector2.Distance(swing.GetChild(0).position, linePoint.position);
+    linePoint.localScale = new Vector3(1f, dis * 3f, 1f);
+}
+finally a line of code that implements the function to detect the swinging point from the nearest block 
+
+ private Transform ClosestSwing()
+ {
+     float closest = Mathf.Infinity;
+     Transform closestSwing = null;
+     foreach (Transform t in swings)
+     {
+         float dis = Vector2.Distance(t.GetChild(0).position, transform.position);
+         if (dis < closest)
+         {
+             closest = dis;
+             closestSwing = t;
+         }
+     }
+     
+     return closestSwing;
+ }
