@@ -46,12 +46,15 @@ private void RotateTowardsSwing(Transform swing)
     float angle = Mathf.Atan2(look.y, look.x) * Mathf.Rad2Deg - 90;
     linePoint.Rotate(0,0,angle);
 }
-Line of code for the line to stretch when in a different position in game    
+
+Line of code for the line to stretch when in a different position in game
+
 private void StretchLine(Transform swing)
 {
     float dis = Vector2.Distance(swing.GetChild(0).position, linePoint.position);
     linePoint.localScale = new Vector3(1f, dis * 3f, 1f);
 }
+
 finally a line of code that implements the function to detect the swinging point from the nearest block 
 
  private Transform ClosestSwing()
