@@ -6,4 +6,4 @@ I've begun working on a New unity project that's made to showcase the concept fo
 Time Spent 2 Hours 
 
 Thursday 26th 
-At 2am I met up with david  to discuss what i wanted to work on for my final year project i discussed the swinging mechanic that I wanted to make for one of my components 
+At 2am I met up with David  to discuss what I wanted to work on for my final year project I discussed the swinging mechanic that I wanted to make for one of my components  I showed him an example of a 3D Game called Chaindive https://youtu.be/n7FWlmoY5IM?si=XJ8uvYYJLSXvzWLZ as reference of what I want to recreate for the project and he stated that it's really complicated to recreate something like that in unity due to the amount of code that'll have to be written for it to function properly. I then showed him another reference of a game that also used swinging physics called Umihara Kawase https://youtu.be/f7fTyhNsXB8?si=Z9OvEWse_cGdW0RM and was a much better reference since there's less code to write for it to work. After wards he helped me fix the code for the required component so that the physics can automatically work on the Game Object that's the PlayerCharacter. 
