@@ -81,3 +81,7 @@ Time Taken 3 Hours
 December 4th
 I followed the video that David has given me and I failed to make the grappling system in the video work but I've successfully wrote the code down correctly the reason why I think its not working is because its overlapping with the swinging code that we did last week. I will get David's assistance on this next week to figure out the issue why its not working 
 Time taken 1 hour 
+
+December 8th 
+I asked Paul to help me figure out the issue with what was wrong with the code and the problem wasn't the code it was that unity was using a new input system and that to make it work in unity it needs to be set to the legacy version and it worked out of the box afterwards. it still needed a lot of work and had a few problems like the square twitching which its swinging from the boxes but it was a success regardless 
+Time taken 3 mins 
