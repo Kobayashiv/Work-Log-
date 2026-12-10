@@ -1,11 +1,11 @@
 # Work-Log-
 A work Log dedicated to  my prototype game for my 3rd year project 
 
-Tuseday 24th 
+## Tuseday 24th ##
 I've begun working on a New unity project that's made to showcase the concept for my third year project I started by trying to implement the movement into the project but following a guide on YouTube but I had a problem with the code I put in. it was that while I was following the tutorial and setting up the jump and movement script the required component that's used to make physics work in the engine properly wasn't functioning properly and I was very lost to why that was { RequireComponent(typeof(Rigidbody2D))]. In the end I ended up leaving the script alone to figure out another day once I got more assistance with coding from David. The main objective I wanted to do was implement a swinging system that reacts to being near an object that the wire can attach to and move side ways which it will create momentum from while it was swinging from a attachable object but I ended up not achieving it due to fatigue. 
 Time Spent 2 Hours 
 
-Thursday 26th 
+## Thursday 26th ##
 At 2am I met up with David  to discuss what I wanted to work on for my final year project I discussed the swinging mechanic that I wanted to make for one of my components  I showed him an example of a 3D Game called Chaindive https://youtu.be/n7FWlmoY5IM?si=XJ8uvYYJLSXvzWLZ as reference of what I want to recreate for the project and he stated that it's really complicated to recreate something like that in unity due to the amount of code that'll have to be written for it to function properly. I then showed him another reference of a game that also used swinging physics called Umihara Kawase https://youtu.be/f7fTyhNsXB8?si=Z9OvEWse_cGdW0RM and was a much better reference since there's less code to write for it to work. After wards he helped me fix the code for the required component so that the physics can automatically work on the Game Object that's the PlayerCharacter. 
 the problem that I was facing that I had the wrong closing brackets for the code to function properly it was { instead of the [ that was the correct line of code to activate it. Afterwards we spend time adding the jump fuction and move input to work 
 
@@ -78,7 +78,7 @@ finally a line of code that implements the function to detect the swinging point
  At the end of our meet up David gave me a link to a video that shows someone made grappling hook in 2D Unity so he can see what I thought about it before we went ahead and implement it into the project Next time we meet again. 
 Time Taken 3 Hours 
 
-December 4th
+## December 4th ##
 I followed the video that David has given me and I failed to make the grappling system in the video work but I've successfully wrote the code down correctly the reason why I think its not working is because its overlapping with the swinging code that we did last week. I will get David's assistance on this next week to figure out the issue why its not working 
 Time taken 1 hour 
 
